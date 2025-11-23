@@ -28,4 +28,4 @@ CloudAPI.getInstance().getPlayerManager().connectPlayerWithService("Player123", 
 
 ## Properties
 
-CloudPlayer implements PropertyHolder, so you can use the - [Properties API](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties) for players.
+CloudPlayer implements PropertyHolder, so you can use the [Properties API](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties) for players.

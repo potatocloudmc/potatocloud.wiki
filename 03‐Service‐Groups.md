@@ -50,4 +50,4 @@ int playerCount = group.getOnlinePlayerCount();
 
 ## Properties
 
-`ServiceGroup` implements `PropertyHolder`, so you can use the [Properties API](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties) for players.
+`ServiceGroup` implements `PropertyHolder`, so you can use the [Properties API](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties) for groups.

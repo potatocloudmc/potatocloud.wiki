@@ -1,4 +1,5 @@
-This page shows you the minimum steps to get started with the potatocloud API.
+This page shows you the minimum steps to get started with the PotatoCloud API.
+The documentation may not cover every API feature, so feel free to explore the API yourself!
 
 ## 1. Add the Dependency
 
@@ -17,8 +18,8 @@ This gives access to all managers: ServiceGroupManager, ServiceManager, Platform
 
 ## 3. Next Steps
 After getting the instance, you can start using the API. Detailed usage examples can be found here:
-- [Service Groups](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
-- [Services](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
+- [Service Groups](https://github.com/potatocloudmc/potatocloud/wiki/03-Service-Groups)
+- [Services](https://github.com/potatocloudmc/potatocloud/wiki/04%E2%80%90Services)
 - [Properties](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
 - [Platforms](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
 - [Events](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)

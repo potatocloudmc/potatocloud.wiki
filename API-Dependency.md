@@ -1,7 +1,7 @@
 # API Dependency
 
 ### Maven
-Add the following to your `pom.xml`:
+Add this to your `pom.xml`:
 
 ```xml
     <repositories>
@@ -22,7 +22,7 @@ Add the following to your `pom.xml`:
 ```
 
 ### Gradle (KTS)
-Add this to your build.gradle.kts:
+Add this to your `build.gradle.kts`:
 
 ```kotlin
 repositories {

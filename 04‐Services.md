@@ -72,17 +72,6 @@ boolean isFull = service.isFull();
 Service current = CloudAPI.getInstance().getServiceManager().getCurrentService();
 ```
 
-## Get Service Info (Example: More can be found in the API)
-
-```java
-String name = service.getName();
-int id = service.getServiceId();
-ServiceStatus status = service.getStatus();
-ServiceGroup group = service.getServiceGroup();
-int port = service.getPort();
-long uptime = service.getUptime();
-```
-
 ## Copy Services files to a template
 
 ```java

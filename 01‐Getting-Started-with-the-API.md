@@ -6,7 +6,7 @@ _**The documentation does not cover every API feature, so feel free to explore t
 
 Make sure to add the potatocloud API to your project:
 
-See the [Dependency page](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency) for Maven and Gradle instructions
+See the [Dependency page](https://github.com/potatocloudmc/potatocloud/wiki/02%E2%80%90API-Dependency) for Maven and Gradle instructions
 
 ## 2. Get the API Instance
 

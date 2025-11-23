@@ -9,7 +9,7 @@ ServiceGroup group = CloudAPI.getInstance().getServiceGroupManager().getServiceG
 ```java
 CloudAPI.getInstance().getServiceGroupManager().createServiceGroup(
     "Lobby",          // name of the group
-    "Paper",          // platform name (e.g., Paper, Spigot)
+    "Paper",          // platform name (e.g., Paper, Purpur)
     "1.21.10",        // platform version
     1,                // min online services (start 1 automatically in this case)
     5,                // max online services

@@ -23,5 +23,5 @@ After getting the instance, you can start using the API. Detailed usage examples
 - [Services](https://github.com/potatocloudmc/potatocloud/wiki/04%E2%80%90Services)
 - [Properties](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties)
 - [Platforms](https://github.com/potatocloudmc/potatocloud/wiki/06%E2%80%90Platforms)
-- [Events](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
+- [Events](https://github.com/potatocloudmc/potatocloud/wiki/07%E2%80%90Events)
 - [Cloud Players](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)

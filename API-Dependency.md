@@ -1,5 +1,3 @@
-# API Dependency
-
 ### Maven
 Add this to your `pom.xml`:
 

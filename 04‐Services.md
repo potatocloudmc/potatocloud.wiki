@@ -78,3 +78,7 @@ Service current = CloudAPI.getInstance().getServiceManager().getCurrentService()
 service.copy("Lobby"); // without filter
 service.copy("Lobby", "/world"); // with filter, will only copy the world folder to the template in this case
 ```
+
+## Properties
+
+`Service` implements `PropertyHolder`, so you can use the [Properties API](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties) for services.

@@ -4,8 +4,6 @@
 ServiceGroup group = CloudAPI.getInstance().getServiceGroupManager().getServiceGroup("Lobby");
 ```
 
---- 
-
 ## Create a Service Group
 
 ```java
@@ -23,7 +21,6 @@ CloudAPI.getInstance().getServiceGroupManager().createServiceGroup(
     100               // start percentage (how full must it be to start new)
 );
 ```
----
 
 ## Delete a Service Group
 
@@ -32,8 +29,6 @@ CloudAPI.getInstance().getServiceGroupManager().deleteServiceGroup("Lobby");
 ```
 You can also use a `ServiceGroup` object instead of the name.
 
----
-
 ## Edit a Service Group
 
 ```java
@@ -41,8 +36,6 @@ group.setMaxPlayers(25);
 group.setFallback(true);
 group.update(); // save changes
 ```
-
---- 
 
 ## Get Services and Players in a Group
 

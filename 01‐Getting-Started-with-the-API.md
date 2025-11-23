@@ -1,6 +1,6 @@
 This page shows you the minimum steps to get started with the potatocloud API.
 
-**The documentation may not cover every API feature, so feel free to explore the API yourself!**
+_**The documentation may not cover every API feature, so feel free to explore the API yourself!**_
 
 ## 1. Add the Dependency
 

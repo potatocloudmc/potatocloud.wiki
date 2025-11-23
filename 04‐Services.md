@@ -18,8 +18,7 @@ List<Service> allServices = CloudAPI.getInstance().getServiceManager().getAllSer
 ## Get online Services
 
 ```java
-List<Service> onlineServices = CloudAPI.getInstance().getServiceManager()
-    .getOnlineServices();s();
+List<Service> onlineServices = CloudAPI.getInstance().getServiceManager().getOnlineServices();
 ```
 
 --- 

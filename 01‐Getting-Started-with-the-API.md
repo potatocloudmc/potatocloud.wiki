@@ -21,7 +21,7 @@ This gives access to all managers: ServiceGroupManager, ServiceManager, Platform
 After getting the instance, you can start using the API. Detailed usage examples can be found here:
 - [Service Groups](https://github.com/potatocloudmc/potatocloud/wiki/03%E2%80%90Service%E2%80%90Groups)
 - [Services](https://github.com/potatocloudmc/potatocloud/wiki/04%E2%80%90Services)
-- [Properties](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
+- [Properties](https://github.com/potatocloudmc/potatocloud/wiki/05%E2%80%90Properties#custom-properties)
 - [Platforms](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
 - [Events](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)
 - [Cloud Players](https://github.com/potatocloudmc/potatocloud/wiki/API-Dependency)

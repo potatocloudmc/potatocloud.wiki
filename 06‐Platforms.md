@@ -5,7 +5,7 @@ Most of it is not relevant for regular users, but if you want to **create platfo
 ## Get All Platforms
 
 ```java
-ist<Platform> platforms = CloudAPI.getInstance().getPlatformManager().getPlatforms();
+List<Platform> platforms = CloudAPI.getInstance().getPlatformManager().getPlatforms();
 ```
 
 ## Get a Platform by Name

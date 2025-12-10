@@ -31,3 +31,5 @@ dependencies {
     compileOnly("com.github.potatocloudmc.potatocloud:api:1.4.0")
 }
 ```
+
+[![](https://jitpack.io/v/potatocloudmc/potatocloud.svg)](https://jitpack.io/#potatocloudmc/potatocloud)

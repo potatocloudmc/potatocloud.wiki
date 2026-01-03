@@ -2,21 +2,21 @@
 Add this to your `pom.xml`:
 
 ```xml
-    <repositories>
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
-    </repositories>
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 
-    <dependencies>
-	<dependency>
-	    <groupId>com.github.potatocloudmc</groupId>
-	    <artifactId>potatocloud</artifactId>
-	    <version>1.4.1</version>
-            <scope>provided</scope>
-	</dependency>
-    </dependencies>
+<dependencies>
+    <dependency>
+        <groupId>com.github.potatocloudmc</groupId>
+        <artifactId>potatocloud</artifactId>
+        <version>1.4.1</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 ```
 
 ### Gradle (KTS)

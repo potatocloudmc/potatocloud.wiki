@@ -13,7 +13,7 @@ Add this to your `pom.xml`:
     <dependency>
         <groupId>com.github.potatocloudmc</groupId>
         <artifactId>potatocloud</artifactId>
-        <version>1.4.1</version>
+        <version>1.4.4</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -28,7 +28,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.github.potatocloudmc:potatocloud:1.4.1")
+    compileOnly("com.github.potatocloudmc:potatocloud:1.4.4")
 }
 ```
 
